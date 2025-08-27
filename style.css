@@ -1,0 +1,188 @@
+@font-face {
+    font-family: 'Inter';
+    src: url(./assets/fonts/Inter-VariableFont_slnt\,wght.ttf);
+    font-weight: 400 600 700;
+    font-size: 14px;
+}
+
+body {
+    background-color: hsl(0, 0%, 8%);
+}
+
+.jessica {
+    width: 400px;
+    height: auto;
+    color: hsl(0, 0%, 100%);
+    background-color: hsl(0, 0%, 12%);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 10px;
+    animation: jess 2s ease-in-out 0.3s 1 normal both;
+}
+@keyframes jess {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+}
+img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+.randall {
+    font-family: 'Inter';
+    margin-bottom: 0px;
+    font-weight: 400 600 700;
+}
+.london  {
+    font-family: 'Inter';
+    color: hsl(75, 94%, 57%);
+    margin-top: 0%;
+    font-weight: 400 600 700;
+}
+.front {
+    font-family: 'Inter';
+    font-weight: 400 600 700;
+}
+.github {
+    display: inline-block;
+    width: 300px;
+    margin: auto;
+    margin-bottom: 10px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: 'Inter';
+    font-weight: 400 600 700;
+    animation: git 1s ease-in 2s 1 normal both;
+}
+@keyframes git {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+    
+    
+
+}
+.github:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    transition: ease-in-out 0.2s;
+}
+.frontend {
+    display: inline-block;
+    width: 300px;
+    margin: auto;
+    margin-bottom: 10px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: 'Inter';
+    font-weight: 400 600 700;
+    animation: front 1s ease-in 2.5s 1 normal both;
+}
+@keyframes front {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+    0% {transform: translateX(0) translateY(-50px);}
+    100% {transform: translateX(0) translateY(0);}
+}
+.frontend:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    transition: ease-in-out 0.2s;
+}
+.link {
+    display: inline-block;
+    width: 300px;
+    margin: auto;
+    margin-bottom: 10px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: 'Inter';
+    font-weight: 400 600 700;
+    animation: link 1s ease-in 3s 1 normal both;
+}
+@keyframes link {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+    0% {transform: translateX(0) translateY(-50px);}
+    100% {transform: translateX(0) translateY(0);}
+}
+.link:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    transition: ease-in-out 0.2s;
+}
+.twitter {
+    display: inline-block;
+    width: 300px;
+    margin: auto;
+    margin-bottom: 10px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: 'Inter';
+    font-weight: 400 600 700;
+    animation: tweet 1s ease-in 3.5s 1 normal both;
+}
+@keyframes tweet {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+    0% {transform: translateX(0) translateY(-50px);}
+    100% {transform: translateX(0) translateY(0);}
+}
+.twitter:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    transition: ease-in-out 0.2s;
+}
+.ig {
+    display: inline-block;
+    width: 300px;
+    margin: auto;
+    margin-bottom: 50px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: 'Inter';
+    font-weight: 400 600 700;
+    animation: ig 1s ease-in 4s 1 normal both;
+}
+@keyframes ig {
+    0% {opacity: 0;}
+    100% {opacity: 1;}
+    0% {transform: translateX(0) translateY(-50px);}
+    100% {transform: translateX(0) translateY(0);}
+}
+.ig:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: black;
+    transition: ease-in-out 0.2s;
+}
+@media (max-width: 375px)
+body {
+    font-size: 14px;
+}
+.menu-item {
+    display: block;
+}
